@@ -1,0 +1,16 @@
+Group Route in the NextJs
+
+we create three different folders
+
+1.sigin
+2.logout
+3.forgot
+we originzed 3 folders in auth folder
+
+but we are having issue with this is
+when you want to navigate to sigin path you need to add /auth/signin to access signin page if directly accessing /sigin without /auth before will be navigate to 404 page
+we must add 3 folder in auth folder for folder originzing purpose only but we are getting this error
+then we have solution that is groups routes
+Defination:we want to originze folder structure but don't want to includine in url path.
+then re-name auth folder name with (auth) to make groups route
+now we can directly accessing /sigin without /auth/sigin path
